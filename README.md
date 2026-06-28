@@ -421,16 +421,16 @@ Changes must be submitted through pull requests. Direct pushes to `main` are not
 ### Validation and Exception Handling
 
 | ID | User Story | Status |
-|----|------------|--------|
-| [US-2367](#us-2367) | Handle academic domain errors with custom exceptions | ✅ |
+|----|------------|-------|
+| [US-2367](#us-2367) | Handle academic domain errors with custom exceptions |✅|
 | [US-2368](#us-2368) | Handle keyboard input errors with custom exceptions | ✅ |
-| [TUS-2371](#tus-2371) | Validate academic domain objects using Jakarta Bean Validation | ✅ |
+| [TUS-2371](#tus-2371) | Validate academic domain objects using Jakarta Bean Validation | ❌ |
 
 ### Architecture and Refactoring
 
 | ID | User Story | Status |
 |----|------------|--------|
-| [US-0000](#us-0000) | Start academic system | ✅ |
+| [US-0000](#us-0000) | Start academic system | ❌ |
 | [TUS-](#tus-) | Refactor domain model using Lombok | ✅ |
 | [TUS-2370](#tus-2370) | Refactor menu operations into AcademicSystemController | ✅ |
 | [TUS-2382](#tus-2382) | Define equality for identifiable domain objects | ✅ |
@@ -439,13 +439,13 @@ Changes must be submitted through pull requests. Direct pushes to `main` are not
 | [TUS-2398](#tus-2398) | Introduce PersistenceService | ✅ |
 | [TUS-2399](#tus-2399) | Introduce ReportService | ✅ |
 | [TUS-2400](#tus-2400) | Simplify AcademicSystemController | ✅ |
-| [TUS-2414](#tus-2414) | Introduce AuthenticationController for JavaFX login | ✅ |
+| [TUS-2414](#tus-2414) | Introduce AuthenticationController for JavaFX login | ❌ |
 
 ### Docker and Deployment
 
 | ID | User Story | Status |
 |----|------------|--------|
-| [TUS-2381](#tus-2381) | Deliver academic system with Docker | ✅ |
+| [TUS-2381](#tus-2381) | Deliver academic system with Docker | ❌ |
 
 ### Testing Infrastructure and Automated Tests
 
@@ -492,12 +492,12 @@ Changes must be submitted through pull requests. Direct pushes to `main` are not
 
 | ID | User Story | Status |
 |----|------------|--------|
-| [TUS-2415](#tus-2415) | Configure CI pipeline with GitHub Actions | ✅ |
-| [TUS-2416](#tus-2416) | Generate test coverage reports | ✅ |
-| [TUS-2417](#tus-2417) | Publish Docker image automatically | ✅ |
-| [TUS-2418](#tus-2418) | Configure pull request validation workflow | ✅ |
-| [TUS-2419](#tus-2419) | Configure release workflow | ✅ |
-| [TUS-2420](#tus-2420) | Configure branch protection for pull requests | ✅ |
+| [TUS-2415](#tus-2415) | Configure CI pipeline with GitHub Actions | ❌ |
+| [TUS-2416](#tus-2416) | Generate test coverage reports | ❌ |
+| [TUS-2417](#tus-2417) | Publish Docker image automatically | ❌ |
+| [TUS-2418](#tus-2418) | Configure pull request validation workflow | ❌ |
+| [TUS-2419](#tus-2419) | Configure release workflow | ❌ |
+| [TUS-2420](#tus-2420) | Configure branch protection for pull requests | ❌ |
 
 [↑ Back to top](#top)
 
@@ -2496,3 +2496,6 @@ This project was developed for educational purposes to support learning in:
 This repository is intended for academic and educational use.
 
 [↑ Back to top](#top)
+#   t e s t e  
+ #   t e s t e  
+ 
